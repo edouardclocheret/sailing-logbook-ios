@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Trip page</title>
+</head>
+<body>
+
+
+<style>
+body{margin:0}
+a{color:#0062CC;text-decoration:none}a:hover{color:#004A99}
+</style>
+
+<div style="width: 390px; height: 1900px; position: relative; overflow: hidden; background: #F2F2F7; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; color: #1C1C1E; -webkit-font-smoothing: antialiased">
+
+  <div style="position: relative; height: 340px; background: #D9E8F5">
+    <svg width="390" height="340" viewBox="0 0 390 340" role="img" aria-label="Map of the trip track from Point Judith to Block Island, colored by speed" style="display: block">
+      <rect width="390" height="340" fill="#D9E8F5"></rect>
+      <path d="M0 250 C50 236 90 262 140 254 C180 248 200 270 236 300 L250 340 L0 340 Z" fill="#EEF0E6"></path>
+      <path d="M268 40 C300 30 344 44 352 80 C360 116 330 140 296 134 C262 128 246 96 252 70 C255 56 260 46 268 40 Z" fill="#EEF0E6"></path>
+      <path d="M290 84 C298 80 306 84 306 92 C306 100 296 102 290 98 Z" fill="#D9E8F5"></path>
+      <path d="M78 252 C96 226 112 210 138 196" stroke="#8DB8EC" stroke-width="5" fill="none" stroke-linecap="round"></path>
+      <path d="M138 196 C168 180 192 164 214 150" stroke="#2F6FD6" stroke-width="5" fill="none" stroke-linecap="round"></path>
+      <path d="M214 150 C230 140 244 130 256 120" stroke="#E8590C" stroke-width="5" fill="none" stroke-linecap="round"></path>
+      <path d="M256 120 C270 108 282 98 294 92" stroke="#2F6FD6" stroke-width="5" fill="none" stroke-linecap="round"></path>
+      <circle cx="78" cy="252" r="7" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="2.5"></circle>
+      <circle cx="296" cy="92" r="8" fill="#1C1C1E"></circle>
+      <path d="M292 92 l4 -5 l4 5" stroke="#FFFFFF" stroke-width="1.8" fill="none"></path>
+      <g transform="translate(180,172)"><circle r="15" fill="#FFFFFF"></circle><circle r="12" fill="#0B6E4F"></circle><path d="M-5 2 c3 -5 7 -5 10 0" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round"></path></g>
+      <g transform="translate(118,214)"><rect x="-16" y="-16" width="32" height="32" rx="8" fill="#FFFFFF"></rect><rect x="-13" y="-13" width="26" height="26" rx="6" fill="#7FA7C9"></rect><path d="M-13 6 l7 -7 l6 5 l5 -4 l8 7 v6 h-26 z" fill="#3C6E91"></path></g>
+      <g transform="translate(236,128)"><rect x="-38" y="-38" width="76" height="24" rx="12" fill="#1C1C1E"></rect><text x="0" y="-21.5" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF" font-family="-apple-system, Inter, sans-serif">Top 7.9 kn</text><circle r="5" fill="#E8590C" stroke="#FFFFFF" stroke-width="2"></circle></g>
+    </svg>
+    <div style="position: absolute; top: 54px; left: 16px; right: 16px; display: flex; justify-content: space-between">
+      <a href="01-trips.html" aria-label="Back to trips" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(255,255,255,0.86); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: #1C1C1E; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></a>
+      <div style="display: flex; gap: 8px">
+        <button type="button" aria-label="Edit trip" style="height: 44px; padding: 0 16px; border: none; border-radius: 22px; background: rgba(255,255,255,0.86); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: #1C1C1E; font: inherit; font-size: 15px; font-weight: 600">Edit</button>
+        <a href="08-share-story.html" aria-label="Share trip story" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(255,255,255,0.86); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: #1C1C1E; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"></path><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"></path></svg></a>
+      </div>
+    </div>
+    <div style="position: absolute; right: 16px; bottom: 34px; display: flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 10px; background: rgba(255,255,255,0.9); font-size: 11px; font-weight: 600; color: #3A3A3C">
+      <span>Slow</span><span style="width: 14px; height: 4px; border-radius: 2px; background: #8DB8EC"></span><span style="width: 14px; height: 4px; border-radius: 2px; background: #2F6FD6"></span><span style="width: 14px; height: 4px; border-radius: 2px; background: #E8590C"></span><span>Fast</span>
+    </div>
+  </div>
+
+  <div style="position: relative; margin-top: -22px; background: #F2F2F7; border-radius: 22px 22px 0 0; padding: 22px 16px 0 16px; display: flex; flex-direction: column; gap: 16px">
+
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 0 4px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #6C6C70">Saturday, November 1</span>
+      <h1 style="margin: 0; font-size: 30px; line-height: 36px; font-weight: 700; letter-spacing: -0.02em">Block Island run</h1>
+      <span style="font-size: 15px; color: #6C6C70">Point Judith → Great Salt Pond · Seabird · Edouard, Camille, Jules</span>
+    </div>
+
+    <div style="background: #FFFFFF; border-radius: 18px; padding: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 16px; column-gap: 8px">
+      <div style="display: flex; flex-direction: column"><span style="font-size: 12px; color: #6C6C70">Distance</span><span style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums">18.4<span style="font-size: 13px; color: #6C6C70; font-weight: 600"> nm</span></span></div>
+      <div style="display: flex; flex-direction: column"><span style="font-size: 12px; color: #6C6C70">Duration</span><span style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums">4h 12m</span></div>
+      <div style="display: flex; flex-direction: column"><span style="font-size: 12px; color: #6C6C70">Moving</span><span style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums">3h 48m</span></div>
+      <div style="display: flex; flex-direction: column"><span style="font-size: 12px; color: #6C6C70">Avg speed</span><span style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums">4.8<span style="font-size: 13px; color: #6C6C70; font-weight: 600"> kn</span></span></div>
+      <div style="display: flex; flex-direction: column"><span style="font-size: 12px; color: #6C6C70">Top speed</span><span style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; color: #B8460A">7.9<span style="font-size: 13px; font-weight: 600"> kn</span></span></div>
+      <div style="display: flex; flex-direction: column"><span style="font-size: 12px; color: #6C6C70">At anchor</span><span style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums">24m</span></div>
+    </div>
+
+    <div style="background: #FFFFFF; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: center; justify-content: space-between">
+        <div style="display: flex; align-items: center; gap: 8px">
+          <span style="width: 28px; height: 28px; border-radius: 8px; background: #EEF3FB; color: #0062CC; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"></path></svg></span>
+          <span style="font-size: 17px; font-weight: 700">Recap</span>
+        </div>
+        <span style="font-size: 12px; color: #6C6C70">Written on device</span>
+      </div>
+      <p style="margin: 0; font-size: 17px; line-height: 25px; color: #1C1C1E">A bright, steady southwesterly carried us out of Point Judith just before ten. We set the sails off the breakwater and hit our best speed of the day mid-crossing, when a pod of dolphins joined us off the starboard bow. Lunch at anchor near the north light, then a gentle reach into Great Salt Pond as the pressure eased.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px">
+        <span style="height: 28px; padding: 0 10px; border-radius: 14px; background: #F2F2F7; font-size: 13px; font-weight: 600; display: flex; align-items: center">Wildlife</span>
+        <span style="height: 28px; padding: 0 10px; border-radius: 14px; background: #F2F2F7; font-size: 13px; font-weight: 600; display: flex; align-items: center">Anchorage</span>
+        <span style="height: 28px; padding: 0 10px; border-radius: 14px; background: #F2F2F7; font-size: 13px; font-weight: 600; display: flex; align-items: center">Crossing</span>
+      </div>
+      <div style="display: flex; gap: 8px; border-top: 1px solid #E5E5EA; padding-top: 4px">
+        <button type="button" style="height: 44px; border: none; background: transparent; color: #0062CC; font: inherit; font-size: 15px; font-weight: 600; padding: 0 4px">Edit</button>
+        <button type="button" style="height: 44px; border: none; background: transparent; color: #0062CC; font: inherit; font-size: 15px; font-weight: 600; padding: 0 8px">Regenerate</button>
+      </div>
+    </div>
+
+    <div style="background: #FFFFFF; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: baseline; justify-content: space-between">
+        <span style="font-size: 17px; font-weight: 700">Speed</span>
+        <span style="font-size: 13px; color: #6C6C70">Drag to scrub the map</span>
+      </div>
+      <svg width="326" height="130" viewBox="0 0 326 130" role="img" aria-label="Speed over time, peaking at 7.9 knots around 11:40, dropping to zero at anchor around 12:10" style="display: block; overflow: visible">
+        <path d="M0 105 H326 M0 59 H326 M0 13 H326" stroke="#E5E5EA" stroke-width="1"></path>
+        <text x="326" y="10" text-anchor="end" font-size="10" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">8 kn</text>
+        <text x="326" y="56" text-anchor="end" font-size="10" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">4</text>
+        <rect x="196" y="13" width="36" height="92" fill="#F2F2F7"></rect>
+        <text x="214" y="70" text-anchor="middle" font-size="10" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">anchor</text>
+        <polyline points="0,82 20,64.8 41,49.8 61,41.8 82,33.7 102,31.4 122,23.4 143,14.2 163,26.8 184,36 204,101.6 224,102.7 245,53.3 265,45.2 286,38.3 306,59 326,82" fill="none" stroke="#2F6FD6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"></polyline>
+        <line x1="143" y1="14" x2="143" y2="105" stroke="#E8590C" stroke-width="1.5" stroke-dasharray="3 3"></line>
+        <circle cx="143" cy="14.2" r="5" fill="#E8590C" stroke="#FFFFFF" stroke-width="2"></circle>
+        <text x="0" y="124" font-size="11" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">10:00</text>
+        <text x="102" y="124" text-anchor="middle" font-size="11" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">11:00</text>
+        <text x="204" y="124" text-anchor="middle" font-size="11" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">12:00</text>
+        <text x="326" y="124" text-anchor="end" font-size="11" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">14:10</text>
+      </svg>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; height: 10px; border-radius: 5px; overflow: hidden; gap: 2px">
+          <span style="width: 22%; background: #8DB8EC"></span><span style="width: 41%; background: #2F6FD6"></span><span style="width: 37%; background: #E8590C"></span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: 12px; color: #3A3A3C">
+          <span>Under 4 kn · 22%</span><span style="text-align: center">4–6 kn · 41%</span><span style="text-align: right">Over 6 kn · 37%</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="background: #FFFFFF; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: center; justify-content: space-between">
+        <span style="font-size: 17px; font-weight: 700">Pressure</span>
+        <span style="display: flex; align-items: center; gap: 4px; height: 26px; padding: 0 10px; border-radius: 13px; background: #FDF0E6; color: #9A3A06; font-size: 13px; font-weight: 600"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l10 10M17 9v8H9"></path></svg>Falling slowly</span>
+      </div>
+      <svg width="326" height="90" viewBox="0 0 326 90" role="img" aria-label="Pressure fell from 1016 to 1012 hectopascals over the trip" style="display: block">
+        <path d="M0 80 H326" stroke="#E5E5EA" stroke-width="1"></path>
+        <path d="M0 18 C80 20 140 30 200 48 S290 66 326 70" fill="none" stroke="#C2540F" stroke-width="2.5" stroke-linecap="round"></path>
+        <text x="0" y="12" font-size="11" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">1016</text>
+        <text x="326" y="62" text-anchor="end" font-size="11" fill="#6C6C70" font-family="-apple-system, Inter, sans-serif">1012 hPa</text>
+      </svg>
+      <span style="font-size: 13px; color: #6C6C70">Down 4 hPa in 4 hours. Worth a look at the forecast before heading back.</span>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <span style="font-size: 20px; font-weight: 700; letter-spacing: -0.01em; padding: 0 4px">Timeline</span>
+      <div style="background: #FFFFFF; border-radius: 18px; padding: 8px 16px; display: flex; flex-direction: column">
+
+        <div style="display: flex; gap: 12px; padding: 10px 0">
+          <span style="width: 40px; font-size: 13px; color: #6C6C70; padding-top: 6px; font-variant-numeric: tabular-nums">09:58</span>
+          <span style="width: 30px; height: 30px; border-radius: 15px; background: #0062CC; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+          <div style="display: flex; flex-direction: column; padding-top: 4px"><span style="font-size: 16px; font-weight: 600">Departed</span><span style="font-size: 13px; color: #6C6C70">Point Judith · 1016 hPa</span></div>
+        </div>
+
+        <div style="display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid #F2F2F7">
+          <span style="width: 40px; font-size: 13px; color: #6C6C70; padding-top: 6px; font-variant-numeric: tabular-nums">10:21</span>
+          <span style="width: 30px; height: 30px; border-radius: 15px; background: #0B2540; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v15"></path><path d="M12 4l7 12h-7"></path><path d="M11 7L6 16h5"></path></svg></span>
+          <div style="display: flex; flex-direction: column; padding-top: 4px"><span style="font-size: 16px; font-weight: 600">Sails up</span><span style="font-size: 13px; color: #6C6C70">Off the breakwater</span></div>
+        </div>
+
+        <div style="display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid #F2F2F7">
+          <span style="width: 40px; font-size: 13px; color: #6C6C70; padding-top: 6px; font-variant-numeric: tabular-nums">11:42</span>
+          <span style="width: 30px; height: 30px; border-radius: 15px; background: #0B6E4F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></span>
+          <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; padding-top: 4px">
+            <span style="font-size: 16px; line-height: 22px">“Pod of dolphins off the starboard bow, maybe six of them, heading toward the island.”</span>
+            <button type="button" style="align-self: flex-start; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px 0 6px; border: none; border-radius: 18px; background: #F2F2F7; font: inherit; font-size: 13px; color: #1C1C1E">
+              <span style="width: 26px; height: 26px; border-radius: 13px; background: #1C1C1E; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"></path></svg></span>
+              <span style="display: flex; gap: 2px; align-items: center" aria-hidden="true"><span style="width: 2px; height: 6px; background: #8E8E93; border-radius: 1px"></span><span style="width: 2px; height: 12px; background: #8E8E93; border-radius: 1px"></span><span style="width: 2px; height: 16px; background: #8E8E93; border-radius: 1px"></span><span style="width: 2px; height: 9px; background: #8E8E93; border-radius: 1px"></span><span style="width: 2px; height: 14px; background: #8E8E93; border-radius: 1px"></span><span style="width: 2px; height: 7px; background: #8E8E93; border-radius: 1px"></span><span style="width: 2px; height: 11px; background: #8E8E93; border-radius: 1px"></span></span>
+              <span style="font-variant-numeric: tabular-nums">0:07</span>
+            </button>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid #F2F2F7">
+          <span style="width: 40px; font-size: 13px; color: #6C6C70; padding-top: 6px; font-variant-numeric: tabular-nums">11:45</span>
+          <span style="width: 30px; height: 30px; border-radius: 15px; background: #3C6E91; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg></span>
+          <div style="flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-top: 4px">
+            <svg viewBox="0 0 120 100" role="img" aria-label="Photo placeholder: dolphins alongside" style="width: 100%; height: 104px; border-radius: 12px; display: block"><rect width="120" height="100" fill="#A9C9E6"></rect><rect y="46" width="120" height="54" fill="#3C6E91"></rect><path d="M30 66 c10 -14 26 -14 36 0 l-6 -2 l-4 6 z" fill="#1F3F57"></path><path d="M70 74 c8 -10 20 -10 28 0 l-5 -1 l-3 4 z" fill="#1F3F57"></path></svg>
+            <svg viewBox="0 0 120 100" role="img" aria-label="Photo placeholder: crew at the bow" style="width: 100%; height: 104px; border-radius: 12px; display: block"><rect width="120" height="100" fill="#F3D9B8"></rect><rect y="54" width="120" height="46" fill="#4A7FAF"></rect><circle cx="88" cy="34" r="12" fill="#F7B26A"></circle><path d="M20 100 L56 40 L60 100 Z" fill="#FFFFFF"></path><path d="M62 100 L62 50 L86 100 Z" fill="#EDEDED"></path></svg>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid #F2F2F7">
+          <span style="width: 40px; font-size: 13px; color: #6C6C70; padding-top: 6px; font-variant-numeric: tabular-nums">12:08</span>
+          <span style="width: 30px; height: 30px; border-radius: 15px; background: #30A14E; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"></circle><path d="M12 7v14M8 10h8M4 14c0 4 4 7 8 7s8-3 8-7"></path></svg></span>
+          <div style="display: flex; flex-direction: column; padding-top: 4px"><span style="font-size: 16px; font-weight: 600">Anchored · Lunch</span><span style="font-size: 13px; color: #6C6C70">Near North Light · 24 min</span></div>
+        </div>
+
+        <div style="display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid #F2F2F7">
+          <span style="width: 40px; font-size: 13px; color: #6C6C70; padding-top: 6px; font-variant-numeric: tabular-nums">14:10</span>
+          <span style="width: 30px; height: 30px; border-radius: 15px; background: #5E5CE6; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v16M18 4v16M6 9h12M6 15h12"></path></svg></span>
+          <div style="display: flex; flex-direction: column; padding-top: 4px"><span style="font-size: 16px; font-weight: 600">Moored</span><span style="font-size: 13px; color: #6C6C70">Great Salt Pond · 1012 hPa</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body></html>
