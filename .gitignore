@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+*.xcresult
+
+# Swift Package Manager
+.build/
+.swiftpm/
+# Package.resolved is committed on purpose (reproducible builds)
+
+# Fastlane (if used later)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Secrets / local config
+*.xcconfig.local
+Secrets.xcconfig
+.env
+.env.*
+
+# Claude Code: personal settings and local memory stay out of git
+.claude/settings.local.json
+CLAUDE.local.md

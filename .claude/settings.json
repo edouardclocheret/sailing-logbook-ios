@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git branch:*)",
+      "Bash(xcodebuild -list:*)",
+      "Bash(xcodebuild -showBuildSettings:*)",
+      "Bash(xcrun simctl list:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/Secrets.xcconfig)"
+    ]
+  }
+}
